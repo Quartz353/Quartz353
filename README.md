@@ -1,16 +1,23 @@
-## Hi there 👋
+# Morning, I'm Quartz353 ✌️
 
-<!--
-**Quartz353/Quartz353** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · Breaking things in a test environment
 
-Here are some ideas to get you started:
+> Good morning. Self-taught programmer, TypeScript & Node.js enjoyer. Never far from tennis. ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Speaks German.
+
+**What are you working on right now?**
+Exploring databases; Around Grenoble France; Building a home lab setup.
+
+**What do you work with?**
+`Rust` · `Python, Go & Rust` · `Swift & iOS` · `Rust & Linux` · `C` · `Perl` · `Java & Kotlin`.
+
+**What do you do?**
+I'm a mobile developer. Just a dev and a terminal. Based in Grenoble France.
+
+**Any fun fact?**
+My side projects have side projects.
+
+**What do you do outside of code?**
+Loves indie games and basketball. Collecting hobbies faster than time.
